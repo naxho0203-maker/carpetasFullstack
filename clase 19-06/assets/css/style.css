@@ -1,0 +1,48 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+
+}
+#borde
+{
+position:fixed; /* Saca a la imagen del flujo normal del texto */
+    top: 44px;          /* Distancia desde el borde superior de la hoja blanca */
+    right: 349px;        /* Distancia desde el borde derecho de la hoja blanca */
+    width: 270px;        /* Puedes ajustar el tamaño aquí si lo necesitas */
+    z-index: -1;
+}
+#borde2
+{
+position:fixed; /* Saca a la imagen del flujo normal del texto */
+    top: 44px;          /* Distancia desde el borde superior de la hoja blanca */
+    right: 666px;        /* Distancia desde el borde derecho de la hoja blanca */
+    width: 270px;        /* Puedes ajustar el tamaño aquí si lo necesitas */
+    z-index: -1;
+}
+#borde3
+{
+position:fixed; /* Saca a la imagen del flujo normal del texto */
+    top: 44px;          /* Distancia desde el borde superior de la hoja blanca */
+    right: 983px;        /* Distancia desde el borde derecho de la hoja blanca */
+    width: 270px;        /* Puedes ajustar el tamaño aquí si lo necesitas */
+    z-index: -1;
+}
+#borde4
+{
+position:fixed; /* Saca a la imagen del flujo normal del texto */
+    top: 44px;          /* Distancia desde el borde superior de la hoja blanca */
+    right: 1300px;        /* Distancia desde el borde derecho de la hoja blanca */
+    width: 270px;        /* Puedes ajustar el tamaño aquí si lo necesitas */
+    z-index: -1;
+}
+.item
+{
+    
+    border-radius: 0%;
+    border-color: lightseagreen;
+    background-color: lightgreen;
+    padding: 34px;
+    text-align: center;
+    flex: 1;
+    margin: 50px;
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricomida</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&family=Lobster&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom">
+        <div class="container">
+            <a class="navbar-brand font-lobster text-white fs-2" href="#">Ricomida</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Recetas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-12 col-md-5">
+                <img src="assets\img\principal.jpg" alt="Pizza Chicago" class="img-fluid hero-img">
+            </div>
+            <div class="col-12 col-md-7 text-center text-md-start mt-4 mt-md-0">
+                <h1 class="fw-bold">PIZZA AL ESTILO CHICAGO CON ESPINACAS Y CHAMPIÑONES</h1>
+                <h4 class="fw-bold my-3">110 MIN / 6 A 8 PORCIONES</h4>
+                <div class="d-flex flex-column flex-md-row gap-3 justify-content-center justify-content-md-start">
+                    <button type="button" id="enviarCorreo" class="btn btn-outline-dark" data-bs-toggle="tooltip"
+                        data-bs-placement="bottom" title="Presiona para enviar a tu correo">Enviar por correo</button>
+                    <button type="button" class="btn btn-outline-dark" data-bs-toggle="tooltip"
+                        data-bs-placement="bottom" title="Agrega esta receta a tus favoritos">Añadir a
+                        favoritos</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="container d-none d-md-block my-5 pb-5 border-bottom">
+        <div id="recipeCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="row">
+                        <div class="col-3"><img src="assets\img\slider-1.png" class="d-block w-100" alt="Receta 1">
+                        </div>
+                        <div class="col-3"><img src="assets\img\slider-2.png" class="d-block w-100" alt="Receta 2">
+                        </div>
+                        <div class="col-3"><img src="assets\img\slider-3.png" class="d-block w-100" alt="Receta 3">
+                        </div>
+                        <div class="col-3"><img src="assets\img\slider-4.png" class="d-block w-100" alt="Receta 4">
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row">
+                        <div class="col-3"><img src="assets\img\slider-5.png" class="d-block w-100" alt="Receta 5">
+                        </div>
+                        <div class="col-3"><img src="assets\img\slider-6.png" class="d-block w-100" alt="Receta 6">
+                        </div>
+                        <div class="col-3"><img src="assets\img\slider-7.png" class="d-block w-100" alt="Receta 7">
+                        </div>
+                        <div class="col-3"><img src="assets\img\slider-8.png" class="d-block w-100" alt="Receta 8">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div class="row">
+            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                <h5 class="mb-4 section-title">INGREDIENTES</h5>
+                <p class="ingredientes">INGREDIENTES Masa 20 gr de levadura seca instantánea 1 cucharadita de azúcar 500
+                    ml agua tibia 100 ml aceite vegetal 4 cucharadas de aceite de oliva 65 gr harina de maíz fina
+                    (chuchoca) 2 cucharaditas de sal 625 gr harina Salsa 5 cucharadas de aceite de oliva ½ cebolla
+                    picada en cubos finos 2 cucharaditas de sal 3 cucharadas de Orégano Gourmet 1 ½ cucharadas de
+                    Albahaca Gourmet 2 tarro de tomates en cubos al natural 2 cucharaditas de azúcar Relleno ½ cebolla,
+                    en cubos 500 gr hojas de espinacas picadas 400 gr de champiñones, laminados 300 gr de queso
+                    mozarella. 4 cucharadas queso parmesano</p>
+            </div>
+            <div class="col-12 col-md-6">
+                <h5 class="mb-4 section-title">PREPARACIÓN</h5>
+                <p class="preparacion">PREPARACIÓN 1. Para la masa, disolver la levadura y el azúcar en agua tibia en un
+                    bol grande. Dejar reposar 2 minutos. Agregar el aceite, la harina de maíz, sal y 400gr de harina.
+                    Mezclar bien. Amasar y agregar el resto de harina, la cantidad necesaria para tener una masa blanda.
+                    Poner en el mesón y amasar por 5 minutos o hasta tener una masa lisa y elástica (agregar harina en
+                    el mesón a medida que se va amasando para que la masa no se pegue) . Poner la masa en un bol
+                    aceitado, tapar con un paño de cocina limpio y dejar reposar hasta que la masa duplique su volumen
+                    (leudar). Golpear la masa para que baje y luego dejar leudar por 40 minutos adicionales. 2. Mientras
+                    tanto preparar la salsa: Calentar 4 cucharadas de aceite en una olla a fuego medio. Agregar la
+                    cebolla, Orégano Gourmet, Albahaca Gourmet, sal y cocinar hasta que la cebolla esté dorada. Agregar
+                    el ajo y cocinar por 30 segundos. Agregar los tomates junto al jugo del tarro, a la mezcla de
+                    cebolla. Agregar el azúcar y cocinar hasta que la mezcla se haya reducido y espesado, como 30
+                    minutos. Sazonar con sal y pimienta a gusto. Reservar. 3. Relleno: Cocinar las chalotas en el aceite
+                    de oliva hasta que estén transparentes. Agregar los champiñones y las espinacas, cocinar hasta que
+                    estén cocidos y se haya evaporado todo el líquido que hayan votado los vegetales. Reservar. 4.
+                    Calentar el horno a 220C. 5. Una vez que la masa haya reposado, dividirla en dos bolas. Estirar cada
+                    masa para cubrir dos moldes (desmontables) de 26 cm, hacer un borde de 5 cm con la masa. Dividir el
+                    relleno entre las dos pizza, tapar con el queso mozarella, luego terminar con la salsa de tomates y
+                    finalmente espolvorear el queso rallado. 6. Hornear por 35 a 40 minutos o hasta que el relleno esté
+                    caliente y la base esté esponjosa y dorada. Esperar unos minutos antes de desmoldar.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 text-center">
+        <h2 class="mb-5 fw-bold">RECETAS RELACIONADAS</h2>
+        <div class="row">
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 text-start"> <!-- Añadido h-100 y text-start, eliminado width fijo -->
+                    <img src="assets\img\recipe-card-1.png" class="card-img-top" alt="Panqueques">
+                    <div class="card-body">
+                        <h5 class="card-title">PANQUEQUES CON MANJAR Y CREMA</h5> <!-- Título restaurado -->
+                        <p class="card-text">Mus enim elementum dignissim class eleifend justo, ut nunc magnis est
+                            vulputate nostra, blandit erat luctus.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 text-start">
+                    <img src="assets\img\recipe-card-2.png" class="card-img-top" alt="Tiramisú">
+                    <div class="card-body">
+                        <h5 class="card-title">TIRAMISÚ</h5> <!-- Título restaurado -->
+                        <p class="card-text">Congue fermentum dignissim rhoncus elementum ac nisi, proin phasellus
+                            lacinia sed faucibus mauris, taciti scelerisque nulla ornare consequat.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 text-start">
+                    <img src="assets\img\recipe-card-3.png" class="card-img-top" alt="Plateada">
+                    <div class="card-body">
+                        <h5 class="card-title">PLATEADA</h5> <!-- Título restaurado -->
+                        <p class="card-text">Cubilia elementum posuere arcu rhoncus egestas lectus, diam aliquam laoreet
+                            ac eleifend risus, urna auctor inceptos mattis dapibus.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section text-center text-white">
+        <h2 class="fw-bold">SUSCRÍBETE EN NUESTRO NEWSLETTER</h2>
+        <p>y obtén las mejores recetas que tenemos en <span class="font-lobster">Ricomida</span></p>
+        <button class="btn btn-outline-light mt-3">Empezar</button>
+    </section>
+
+
+    <footer class="bg-dark-custom text-center py-4">
+        <h1 class="font-lobster text-white mb-0">Ricomida</h1>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

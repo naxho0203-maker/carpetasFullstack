@@ -1,0 +1,142 @@
+    *margen {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    #header {
+        width: 66%;
+        height: 1600px;
+        background-color: #000000;
+        position: absolute;
+        top: 0;
+        left: 540px;
+        z-index: -1;
+    }
+    #titulo {
+        top: 0px;
+        left: 1060px;
+        z-index: 10;
+        font-size: 32px;
+        color: #ffffff;
+        font-family: "Raleway Light(300)", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 300;
+        font-style: normal;
+        position: absolute;
+    }
+    #Iguana {
+        position: absolute;
+        bottom: 500px;
+        left: -87px;
+        width: 1255px;
+        height: 580px;
+    }
+    #main {
+        top: 700px;
+        left: 629px;
+        width: 500px;
+        text-align: left;
+        line-height: 1, 2;
+        z-index: 10;
+        color: #ffffff;
+        font-family: "Raleway", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 300;
+        font-style: normal;
+        position: absolute;
+    }
+    #Iguana2 {
+        position: relative;
+        bottom: 220px;
+        left: 610px;
+        width: 390px;
+        height: 230px;
+    }
+    #h2 {
+        left: 330px;
+        top: 300px;
+        color: #ffffff;
+        font-family: "Raleway", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        position: absolute;
+        text-align: left;
+        font-size: 250%;
+        z-index: 11;
+    }
+    #sectioniconos {
+        width: 1255px;
+        height: 310px;
+        background-color: #1e1a13;
+        opacity: 98%;
+        bottom: -140px;
+        right: -668px;
+        z-index: 10;
+        position: absolute;
+    }
+    #seci {
+        display: flex;
+        justify-content: space-around;
+        position: absolute;
+        gap: 200px;
+        align-items: center;
+        text-align: center;
+        z-index: 12;
+        left: 180px;
+        font-size: 20px;
+        color: #ffffff;
+        white-space: nowrap;
+    }
+    #icono {
+        height: 40px;
+        width: 60px;
+    }
+    .icono i {
+        font-size: 3rem;
+    }
+
+    #Iguana3 {
+        position: absolute;
+        top: 650px;
+        left: 40px;
+        width: 320px;
+        height: 200px;
+    }
+    #Iguana4 {
+        position: absolute;
+        top: 650px;
+        left: 370px;
+        width: 320px;
+        height: 200px;
+    }
+    #Iguana5 {
+        position: absolute;
+        top: 650px;
+        left: 700px;
+        width: 320px;
+        height: 200px;
+    }
+    #back{
+        width: 1257px;
+        height: 95px;
+        background-color: #1e1a13;
+        opacity: 98%;
+        bottom: -1590px;
+        left: 532px;
+        z-index: 10;
+        position: relative;
+    }
+    #tex{
+        color: #ffffff;
+        font-family: "Raleway", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        position: relative;
+        text-align: center;
+        justify-content: center;
+        left: 12%;
+        bottom: -1500px;
+        z-index: 12;
+        letter-spacing: 0;
+        font: normal normal 300 18px/35px Raleway;
+    }

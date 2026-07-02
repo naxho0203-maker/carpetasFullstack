@@ -1,0 +1,248 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #000000; 
+    background-color: #f8f9fa;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+}
+
+.navbar-dark {
+    background-color: #373A3C !important; 
+    padding: 0.75rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo-nav {
+    max-height: 40px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.logo-nav:hover {
+    transform: scale(1.05);
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #1ACACF !important;
+}
+
+/* (Portada)*/
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), 
+                      url('../img/bg-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 75vh;
+    min-height: 500px; /* Evita que se aplaste demasiado en pantallas pequeñas */
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.hero-section p {
+    font-size: 1.15rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.btn-outline-blanco {
+    background-color: transparent;
+    color: white;
+    font-weight: 600;
+    padding: 0.6rem 1.8rem;
+    border: 2px solid white;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-blanco:hover {
+    background-color: white;
+    color: #000000; 
+}
+
+#acerca-de-mi {
+    padding: 90px 0;
+    background-color: white;
+}
+
+#acerca-de-mi h2 {
+    font-size: 2.5rem;
+    color: #000000; 
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.icono-art {
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.icono-art:hover {
+    transform: translateY(-5px);
+}
+
+.icono-art i {
+    font-size: 3.5rem;
+    color: #000000; 
+    margin-bottom: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.icono-art:hover i {
+    color: #1ACACF; 
+}
+
+.icono-art h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #000000; 
+}
+
+#mis-trabajos {
+    background-color: #1ACACF;
+    padding: 90px 0;
+}
+
+#mis-trabajos h2 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 4rem;
+}
+
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 1.5rem;
+    background-color: white;
+}
+
+.card-title {
+    color: #000000; 
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+}
+
+.card-text {
+    color: #000000; 
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#contacto {
+    padding: 90px 0;
+    background-color: #f8f9fa;
+}
+
+#contacto h2 {
+    font-size: 2.5rem;
+    color: #000000; 
+}
+
+.form-label {
+    font-weight: 600;
+    color: #000000; 
+}
+
+.form-control {
+    border: 1px solid #CED4DA;
+    padding: 0.75rem;
+    border-radius: 6px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    color: #000000; 
+}
+
+.form-control:focus {
+    border-color: #1ACACF;
+    box-shadow: 0 0 0 0.25rem rgba(26, 202, 207, 0.25);
+}
+
+.btn-turquesa {
+    background-color: #1ACACF;
+    color: white;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    border: 2px solid #1ACACF;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-turquesa:hover {
+    background-color: #15a3a7;
+    border-color: #15a3a7;
+    color: white;
+}
+
+.card .btn-turquesa {
+    background-color: transparent;
+    color: #1ACACF;
+    border: 1px solid #1ACACF;
+    width: 100%;
+}
+
+.card .btn-turquesa:hover {
+    background-color: #1ACACF;
+    color: white;
+}
+
+.btn-outline-blanco {
+    background-color: transparent;
+    color: white;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    border: 2px solid #1ACACF;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-blanco:hover {
+    background-color: white;
+    color: #000000; 
+}
+
+/*  Footer */
+footer {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    padding: 25px 0;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,134 @@
+/*Estilos General */
+body {
+    font-family: "Roboto", "Open Sans", sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.cupon-navbar {
+    background-color: #2caf57 !important;
+    padding: 0.8rem 0;
+}
+
+.cupon-navbar .navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff !important;
+    letter-spacing: 0.5px;
+}
+
+.cupon-navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* --- Tarjeta (Card) --- */
+.cupon-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.cupon-card .card-img-top {
+    object-fit: cover;
+    height: 220px;
+}
+
+.cupon-card .card-body {
+    padding: 1.25rem;
+}
+
+.cupon-card .card-title {
+    color: #212529;
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1.4;
+    margin-bottom: 0.75rem;
+}
+
+.cupon-card .card-subtitle {
+    font-size: 0.95rem;
+    color: #707070 !important;
+}
+
+/* Ubicación */
+.card-ubi {
+    font-size: 0.85rem;
+    color: #707070;
+}
+
+.card-location i {
+    color: #707070;
+}
+
+/* Precios  */
+.cupon-precios {
+    margin-top: 0.5rem;
+}
+
+.precio-antiguo {
+    color: #707070;
+    font-size: 1.05rem;
+}
+
+.precio-actual {
+    color: #28A745;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+#contacto {
+    padding: 30px 0;
+    background-color: #28A745;
+
+}
+
+#contacto h2 {
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #000000;
+}
+
+.form-control {
+    border: 1px solid #CED4DA;
+    padding: 0.75rem;
+    border-radius: 6px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    color: #000000;
+}
+
+.btn-turquesa {
+    background-color: #fff;
+    color: #212529;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+footer {
+    background-color: #ffffff;
+    padding: 40px 0; 
+}
+
+footer .imgfoot {
+    padding-bottom: 15px; 
+}
+
+.footer-logo {
+    max-height: 28px; 
+    width: auto;
+    display: block;
+}
+.footer-text {
+    color: #707070; 
+    font-size: 0.95rem;
+    font-weight: 300;
+    line-height: 1.4;
+    max-width: 250px; 
+    margin: 0 auto !important; 
+}
